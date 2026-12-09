@@ -1,0 +1,200 @@
+/* Basisstijl voor het hele systeem. Zelfde stijl als mijn portfolio: wit, grijs en zwart. */
+
+:root {
+    --achtergrond: #ffffff;
+    --tekst: #111111;
+    --tekst-zacht: #555555;
+    --grijs: #f4f4f4;
+    --veld: #f8f8f8;
+    --rand: #e1e1e1;
+    --fout: #b00020;
+    --radius: 4px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--tekst);
+    background: var(--achtergrond);
+}
+
+/* Navigatie */
+
+.navigatie {
+    position: sticky;
+    top: 0;
+    background: var(--achtergrond);
+    border-bottom: 1px solid var(--rand);
+}
+
+.navigatie-binnen {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.logo {
+    font-weight: 600;
+    color: var(--tekst);
+    text-decoration: none;
+    margin-right: auto;
+}
+
+.nav-link {
+    color: var(--tekst);
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.nav-link:hover {
+    opacity: 0.6;
+}
+
+.nav-link.actief {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Inhoud */
+
+.inhoud {
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0 0 24px;
+}
+
+.kaart {
+    background: var(--achtergrond);
+    border: 1px solid var(--rand);
+    border-radius: var(--radius);
+    padding: 32px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.kaart p {
+    margin: 0;
+    color: #333333;
+}
+
+/* Formulieren (gebruikt vanaf de registratie) */
+
+.veld {
+    margin-bottom: 16px;
+}
+
+.veld label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.veld input {
+    width: 100%;
+    padding: 13px 16px;
+    font: inherit;
+    border: 1px solid var(--rand);
+    border-radius: var(--radius);
+    background: var(--veld);
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.veld input:focus {
+    border-color: var(--tekst);
+    background: var(--achtergrond);
+    outline: none;
+}
+
+/* Fouten blijven rood, anders vallen ze niet op */
+.fout {
+    color: var(--fout);
+    font-size: 14px;
+    margin: 4px 0 0;
+}
+
+.melding {
+    padding: 12px 16px;
+    border: 1px solid var(--rand);
+    border-radius: var(--radius);
+    margin-bottom: 16px;
+    background: var(--grijs);
+    color: var(--tekst);
+}
+
+.knop {
+    display: inline-block;
+    padding: 12px 26px;
+    font: inherit;
+    font-weight: 500;
+    color: #ffffff;
+    background: #000000;
+    border: 1px solid #000000;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.knop:hover {
+    background: #222222;
+}
+
+.knop-wit {
+    color: #000000;
+    background: #ffffff;
+}
+
+.knop-wit:hover {
+    color: #ffffff;
+    background: #000000;
+}
+
+/* Een knop die eruitziet als een link, bijvoorbeeld "Uitloggen" in de navigatie */
+.link-knop {
+    padding: 0;
+    font: inherit;
+    font-weight: 500;
+    color: var(--tekst);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.link-knop:hover {
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .navigatie-binnen {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .inhoud {
+        margin: 32px auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .kaart {
+        padding: 16px;
+    }
+}
