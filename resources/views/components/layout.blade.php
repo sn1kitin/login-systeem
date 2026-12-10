@@ -14,6 +14,10 @@
 
             <x-nav-link href="{{ route('home') }}" :active="request()->routeIs('home')">Home</x-nav-link>
             <x-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">Dashboard</x-nav-link>
+
+            @guest
+                <x-nav-link href="{{ route('register') }}" :active="request()->routeIs('register')">Registreren</x-nav-link>
+            @endguest
         </nav>
     </header>
 
