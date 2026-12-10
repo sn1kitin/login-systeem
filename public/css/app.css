@@ -1,5 +1,3 @@
-/* Basisstijl voor het hele systeem. Zelfde stijl als mijn portfolio: wit, grijs en zwart. */
-
 :root {
     --achtergrond: #ffffff;
     --tekst: #111111;
@@ -121,8 +119,14 @@ h1 {
 }
 
 /* Fouten blijven rood, anders vallen ze niet op */
-.fout {
+.veld .fout {
     color: var(--fout);
+    font-size: 14px;
+    margin: 4px 0 0;
+}
+
+.veld .uitleg {
+    color: var(--tekst-zacht);
     font-size: 14px;
     margin: 4px 0 0;
 }
