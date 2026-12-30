@@ -101,6 +101,11 @@ return [
         ],
     ],
 
+    // Aantal minuten dat de bevestigingslink in de e-mail geldig is
+    'verification' => [
+        'expire' => 60,
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Password Confirmation Timeout
