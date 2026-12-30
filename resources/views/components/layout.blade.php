@@ -33,6 +33,10 @@
     <main class="inhoud">
         <h1>{{ $heading }}</h1>
 
+        @if (session('status'))
+            <p class="melding" role="status">{{ session('status') }}</p>
+        @endif
+
         {{ $slot }}
     </main>
 </body>
